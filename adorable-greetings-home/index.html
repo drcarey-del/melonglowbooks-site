@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adorable Greetings™ — The future is ours.</title>
+<meta name="description" content="Adorable Greetings™ greeting cards. The New Tradition: home robots, the people they live with, and the dogs who already know the way. Classic painted designs and tarjetas en español. 5×7 folded, printed in the USA. The future is ours.">
+<link rel="canonical" href="https://adorablegreetings.com/">
+<link rel="icon" href="/images/adorable-greetings-logo.png" type="image/png">
+<meta property="og:title" content="Adorable Greetings™ — The future is ours.">
+<meta property="og:description" content="The New Tradition, classic painted greeting cards, and tarjetas en español. 5×7 folded, printed in the USA.">
+<meta property="og:image" content="https://adorablegreetings.com/images/cards/new/robots-xmas/RobotXmas-17-the-new-tradition-aurora-skyline.jpg">
+<meta property="og:url" content="https://adorablegreetings.com/">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,600;0,700;0,800;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#1B2440;
+    --gold:#C9A227;
+    --black:#111111;
+    --muted:#3A4154;
+    --line:rgba(17,17,17,0.12);
+    --white:#FFFFFF;
+    --wash:#F3F1EC;
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--white);color:var(--black);font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+  .skip{position:absolute;left:-999px;top:0;background:var(--navy);color:#fff;padding:8px 14px;z-index:100}
+  .skip:focus{left:12px;top:12px}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+  @media (max-width:640px){.wrap{padding:0 16px}}
+
+  header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,0.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{max-width:var(--maxw);margin:0 auto;padding:12px 28px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  @media (max-width:640px){.nav{padding:10px 16px}}
+  .brand{display:flex;align-items:center;gap:14px;text-decoration:none;min-width:0}
+  .wordmark{display:inline-block;flex:0 0 auto}
+  .wordmark img{height:52px;width:auto}
+  .brand .slogan{font-family:'Poppins',sans-serif;font-style:italic;font-weight:600;font-size:0.95rem;color:var(--navy);white-space:nowrap}
+  @media (max-width:720px){
+    .wordmark img{height:44px}
+    .brand .slogan{font-size:0.8rem}
+  }
+  .nav-links{display:flex;gap:18px;align-items:center;flex-wrap:wrap;font-size:0.92rem;font-weight:600}
+  .nav-links a{text-decoration:none;color:var(--muted)}
+  .nav-links a:hover{color:var(--navy)}
+  .nav-links a.pill{background:var(--navy);color:#fff;padding:8px 16px;border-radius:22px}
+  .nav-links a.pill:hover{background:#2a3558;color:#fff}
+  @media (max-width:640px){
+    .nav-links{gap:12px;font-size:0.82rem}
+    .cta-row .btn{flex:1 1 auto;min-width:min(100%,220px)}
+  }
+
+  .hero{padding:48px 0 28px}
+  .hero-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:48px;align-items:center}
+  @media (max-width:900px){.hero-grid{grid-template-columns:1fr;gap:28px}.hero{padding:32px 0 12px}}
+  .eyebrow{font-size:0.72rem;letter-spacing:0.14em;text-transform:uppercase;font-weight:700;color:var(--gold);margin:0 0 12px}
+  h1{font-family:'Poppins',sans-serif;font-weight:800;font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.08;margin:0 0 10px;color:var(--navy);letter-spacing:-0.02em}
+  .hero .tagline{font-family:'Poppins',sans-serif;font-style:italic;font-weight:600;font-size:1.35rem;color:var(--navy);margin:0 0 18px}
+  .lede{font-size:1.06rem;line-height:1.65;color:var(--muted);margin:0 0 16px;max-width:44ch}
+  .specs{font-size:0.92rem;line-height:1.6;color:var(--muted);margin:0 0 22px}
+  .specs strong{color:var(--black)}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-block;text-align:center;text-decoration:none;font-weight:700;font-size:0.92rem;padding:12px 20px;border-radius:24px;transition:transform .12s ease,box-shadow .12s ease}
+  .btn:hover{transform:translateY(-1px);box-shadow:0 8px 18px rgba(17,17,17,.18)}
+  .btn-navy{background:var(--navy);color:#fff}
+  .btn-gold{background:var(--gold);color:var(--navy)}
+  .btn-ghost{background:transparent;color:var(--navy);border:1.5px solid var(--navy)}
+  .hero-art{background:var(--wash);border-radius:16px;padding:18px;display:flex;justify-content:center}
+  .hero-art img{width:100%;height:auto;max-height:640px;object-fit:contain;filter:saturate(1.12) contrast(1.04)}
+
+  section.collection{padding:56px 0 24px}
+  .section-head{margin:0 0 28px;max-width:62ch}
+  .section-head h2{font-family:'Poppins',sans-serif;font-weight:800;font-size:clamp(1.5rem,3vw,2rem);color:var(--navy);margin:0 0 8px}
+  .section-head p{margin:0;color:var(--muted);line-height:1.65}
+  .card-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  @media (max-width:1000px){.card-grid{grid-template-columns:repeat(3,1fr)}}
+  @media (max-width:720px){.card-grid{grid-template-columns:repeat(2,1fr);gap:14px}}
+  .card{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit;transition:transform .15s ease,box-shadow .15s ease}
+  .card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(17,17,17,.12)}
+  .card-img{background:var(--wash);display:flex;align-items:center;justify-content:center;padding:12px}
+  .card-img.sq{aspect-ratio:1/1}
+  .card-img.portrait{aspect-ratio:2/3;padding:16px 16px 8px}
+  .card-img img{width:100%;height:100%;object-fit:contain;filter:saturate(1.1) contrast(1.03)}
+  .card-img.portrait img{object-fit:cover;border-radius:4px;box-shadow:0 8px 20px rgba(17,17,17,.18);filter:saturate(1.12) contrast(1.04)}
+  .card-body{padding:12px 14px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .card-body h3{font-family:'Poppins',sans-serif;font-size:1rem;margin:0;color:var(--navy);line-height:1.25;min-height:2.5em}
+  .card-body .btn{font-size:0.8rem;padding:8px 12px;width:100%}
+  .section-cta{margin:28px 0 0;display:flex;flex-wrap:wrap;gap:12px}
+
+  .retailers{background:var(--navy);color:#fff;padding:56px 0;margin-top:48px}
+  .retailers h2{font-family:'Poppins',sans-serif;font-weight:800;font-size:clamp(1.5rem,3vw,2rem);margin:0 0 10px}
+  .retailers p{color:#D8DCEA;line-height:1.65;max-width:58ch;margin:0 0 22px}
+  .retailers .btn-gold:hover{box-shadow:0 8px 18px rgba(0,0,0,.3)}
+  .retailers .btn-ghost{border-color:#fff;color:#fff}
+
+  .contact{padding:56px 0 24px}
+  .contact h2{font-family:'Poppins',sans-serif;font-weight:800;font-size:1.6rem;color:var(--navy);margin:0 0 10px}
+  .contact p{color:var(--muted);line-height:1.65;margin:0 0 8px;max-width:52ch}
+  .contact a{color:var(--navy);font-weight:600;text-decoration:none;border-bottom:1px solid var(--gold)}
+  .contact a:hover{color:var(--black)}
+
+  footer{padding:36px 0 56px}
+  .footer-grid{border-top:1px solid var(--line);padding-top:28px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+  .footer-brand{font-family:'Poppins',sans-serif;font-weight:700;color:var(--navy)}
+  footer p{margin:0 0 6px;color:var(--muted);font-size:0.92rem;line-height:1.55}
+  footer a{color:var(--navy);font-weight:600;text-decoration:none;border-bottom:1px solid var(--gold)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="nav">
+    <a class="brand" href="/adorable-greetings-home/">
+      <span class="wordmark">
+        <img src="/images/adorable-greetings-logo.png" width="794" height="516" alt="Adorable Greetings™">
+      </span>
+      <span class="slogan">The future is ours.</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#the-new-tradition">The New Tradition</a>
+      <a href="#classic">Classic</a>
+      <a href="#tarjetas-en-espanol">En Espa&ntilde;ol</a>
+      <a href="#retailers">For Retailers</a>
+      <a class="pill" href="/greeting-cards.html#the-new-tradition">Shop the cards</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="the-new-tradition">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Adorable Greetings™</p>
+        <h1>The New Tradition</h1>
+        <p class="tagline">The future is ours.</p>
+        <p class="lede">Home robots, the people they live with, and the dogs who already know the way. Seventy-five original designs for Christmas, New Year, Navidad, birthdays, get well and thank you.</p>
+        <p class="specs"><strong>Set of 6 &mdash; $39</strong> &middot; <strong>Single card &mdash; $8</strong><br>5&times;7 folded &middot; heavy 100 lb matte stock &middot; envelope in a clear sleeve &middot; blank inside &middot; printed in the USA. Flat $4.99 shipping anywhere in the US.</p>
+        <div class="cta-row">
+          <a class="btn btn-gold" href="/greeting-cards.html#the-new-tradition">Shop The New Tradition</a>
+          <a class="btn btn-navy" href="https://buy.stripe.com/fZufZhdoO2dResD2H28so1G?client_reference_id=NT-ASSORTED" target="_blank" rel="noopener">Assorted set of 6 &mdash; $39</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="/images/cards/new/robots-xmas/RobotXmas-17-the-new-tradition-aurora-skyline.jpg" width="800" height="800" alt="The New Tradition Christmas card: a home robot trims the tree with a beagle while Santa flies past the window in a white electric car">
+      </div>
+    </div>
+  </section>
+
+  <section class="collection" aria-labelledby="nt-heading">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="nt-heading">Featured from The New Tradition</h2>
+        <p>Realistic home robots in original scenes, with the people and dogs they share the day with. Choose a design on the shop page, then a set of 6 of that design or a single card.</p>
+      </div>
+      <div class="card-grid">
+        <a class="card" href="/greeting-cards.html#card-rxm-17">
+          <div class="card-img sq"><img src="/images/cards/new/robots-xmas/RobotXmas-17-the-new-tradition-aurora-skyline.jpg" width="800" height="800" alt="The New Tradition card with envelope"></div>
+          <div class="card-body"><h3>The New Tradition</h3><span class="btn btn-navy">See this card</span></div>
+        </a>
+        <a class="card" href="/greeting-cards.html#card-rxm-21">
+          <div class="card-img sq"><img src="/images/cards/new/robots-xmas/RobotXmas-21-upgrade-your-holidays-gift-car.jpg" width="800" height="800" alt="Upgrade Your Holidays card with envelope"></div>
+          <div class="card-body"><h3>Upgrade Your Holidays</h3><span class="btn btn-navy">See this card</span></div>
+        </a>
+        <a class="card" href="/greeting-cards.html#card-rxm-23">
+          <div class="card-img sq"><img src="/images/cards/new/robots-xmas/RobotXmas-23-rocket-ride-flying-car.jpg" width="800" height="800" alt="Rocket Ride Merry Christmas card with envelope"></div>
+          <div class="card-body"><h3>Rocket Ride</h3><span class="btn btn-navy">See this card</span></div>
+        </a>
+        <a class="card" href="/greeting-cards.html#card-rxm-25">
+          <div class="card-img sq"><img src="/images/cards/new/robots-xmas/RobotXmas-25-everyday-future-snowy-walk.jpg" width="800" height="800" alt="Everyday Future Merry Christmas card with envelope"></div>
+          <div class="card-body"><h3>Everyday Future</h3><span class="btn btn-navy">See this card</span></div>
+        </a>
+        <a class="card" href="/greeting-cards.html#card-ntny-01">
+          <div class="card-img sq"><img src="/images/cards/new/nt-newyear/NTNewYear-01-happy-new-year-2027-rooftop-fireworks.jpg" width="800" height="800" alt="Happy New Year 2027 card with envelope"></div>
+          <div class="card-body"><h3>Happy New Year 2027</h3><span class="btn btn-navy">See this card</span></div>
+        </a>
+        <a class="card" href="/greeting-cards.html#card-ntbd-11">
+          <div class="card-img sq"><img src="/images/cards/new/nt-birthday/NTBirthday-11-happy-birthday-future-park-party.jpg" width="800" height="800" alt="Happy Birthday Future card with envelope"></div>
+          <div class="card-body"><h3>Happy Birthday Future</h3><span class="btn btn-navy">See this card</span></div>
+        </a>
+        <a class="card" href="/greeting-cards.html#card-ntgw-01">
+          <div class="card-img sq"><img src="/images/cards/new/nt-getwell/NTGetWell-01-get-well-2-0-soup-drone.jpg" width="800" height="800" alt="Get Well 2.0 card with envelope"></div>
+          <div class="card-body"><h3>Get Well 2.0</h3><span class="btn btn-navy">See this card</span></div>
+        </a>
+        <a class="card" href="/greeting-cards.html#card-ntty-01">
+          <div class="card-img sq"><img src="/images/cards/new/nt-thankyou/NTThankYou-01-thanks-a-terabyte-holo-heart.jpg" width="800" height="800" alt="Thanks a Terabyte card with envelope"></div>
+          <div class="card-body"><h3>Thanks a Terabyte</h3><span class="btn btn-navy">See this card</span></div>
+        </a>
+      </div>
+      <div class="section-cta">
+        <a class="btn btn-gold" href="/greeting-cards.html#nt-designs">See all 75 designs</a>
+        <a class="btn btn-ghost" href="https://buy.stripe.com/fZufZhdoO2dResD2H28so1G?client_reference_id=NT-ASSORTED" target="_blank" rel="noopener">Assorted set of 6 &mdash; $39</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="collection" id="classic" aria-labelledby="classic-heading">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="classic-heading">Classic Adorable Greeting Cards</h2>
+        <p>Original painted scenes with a golden puppy, for birthdays, congratulations, get well, holidays and the days in between. Sixty-three designs, each shown full size in the shop.</p>
+      </div>
+      <div class="card-grid">
+        <a class="card" href="/greeting-cards.html#card-happy-birthday">
+          <div class="card-img portrait"><img src="/images/cards/birthday/happy-birthday.jpg?v=20261021b" width="800" height="1200" alt="Happy Birthday greeting card"></div>
+          <div class="card-body"><h3>Happy Birthday</h3><span class="btn btn-navy">See this card</span></div>
+        </a>
+        <a class="card" href="/greeting-cards.html#card-lets-party">
+          <div class="card-img portrait"><img src="/images/cards/birthday/lets-party.jpg?v=20261021b" width="800" height="1200" alt="Let's Party greeting card"></div>
+          <div class="card-body"><h3>Let&rsquo;s Party</h3><span class="btn btn-navy">See this card</span></div>
+        </a>
+        <a class="card" href="/greeting-cards.html#card-make-a-wish">
+          <div class="card-img portrait"><img src="/images/cards/birthday/make-a-wish.jpg?v=20261021b" width="800" height="1200" alt="Make a Wish greeting card"></div>
+          <div class="card-body"><h3>Make a Wish</h3><span class="btn btn-navy">See this card</span></div>
+        </a>
+        <a class="card" href="/greeting-cards.html#card-congratulations">
+          <div class="card-img portrait"><img src="/images/cards/occasions/congratulations.jpg?v=20261021" width="800" height="1200" alt="Congratulations greeting card"></div>
+          <div class="card-body"><h3>Congratulations!</h3><span class="btn btn-navy">See this card</span></div>
+        </a>
+        <a class="card" href="/greeting-cards.html#card-get-well-soon">
+          <div class="card-img portrait"><img src="/images/cards/occasions/get-well-soon.jpg?v=20261022" width="800" height="1200" alt="Get Well Soon greeting card"></div>
+          <div class="card-body"><h3>Get Well Soon</h3><span class="btn btn-navy">See this card</span></div>
+        </a>
+        <a class="card" href="/greeting-cards.html#card-carousel">
+          <div class="card-img portrait"><img src="/images/cards/classic/carousel.jpg" width="800" height="1200" alt="Carousel greeting card"></div>
+          <div class="card-body"><h3>Carousel</h3><span class="btn btn-navy">See this card</span></div>
+        </a>
+        <a class="card" href="/greeting-cards.html#card-warmest-holiday-greetings">
+          <div class="card-img portrait"><img src="/images/cards/classic/warmest-holiday-greetings.jpg" width="800" height="1200" alt="Warmest Holiday Greetings card"></div>
+          <div class="card-body"><h3>Warmest Holiday Greetings</h3><span class="btn btn-navy">See this card</span></div>
+        </a>
+        <a class="card" href="/greeting-cards.html#card-happy-birthday-grandma">
+          <div class="card-img portrait"><img src="/images/cards/birthday/happy-birthday-grandma.jpg?v=20261021b" width="800" height="1200" alt="Happy Birthday, Grandma greeting card"></div>
+          <div class="card-body"><h3>Happy Birthday, Grandma</h3><span class="btn btn-navy">See this card</span></div>
+        </a>
+      </div>
+      <div class="section-cta">
+        <a class="btn btn-gold" href="/greeting-cards.html#classic">See all classic designs</a>
+        <a class="btn btn-navy" href="https://buy.stripe.com/cNifZh4SiaKn70b4Pa8so11" target="_blank" rel="noopener">Pack of 6 &mdash; $39</a>
+        <a class="btn btn-ghost" href="https://buy.stripe.com/4gMbJ12Kag4H98j95q8so0Z" target="_blank" rel="noopener">Single card &mdash; $8</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="collection" id="tarjetas-en-espanol" aria-labelledby="es-heading">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="es-heading">Tarjetas en Espa&ntilde;ol</h2>
+        <p>Eighty Spanish-language designs for Navidad, cumplea&ntilde;os, gracias, mej&oacute;rate, D&iacute;a de las Madres and more. Blank inside. Set of 6 of one design $39, single card $8.</p>
+      </div>
+      <div class="card-grid">
+        <a class="card" href="/greeting-cards.html#card-nav-01">
+          <div class="card-img sq"><img src="/images/cards/new/navidad/Navidad-01-feliz-navidad-golden.jpg" width="800" height="800" alt="¡Feliz Navidad! card with envelope"></div>
+          <div class="card-body"><h3>¡Feliz Navidad!</h3><span class="btn btn-navy">See this card</span></div>
+        </a>
+        <a class="card" href="/greeting-cards.html#card-nav-02">
+          <div class="card-img sq"><img src="/images/cards/new/navidad/Navidad-02-felices-fiestas-corgi.jpg" width="800" height="800" alt="¡Felices Fiestas! card with envelope"></div>
+          <div class="card-body"><h3>¡Felices Fiestas!</h3><span class="btn btn-navy">See this card</span></div>
+        </a>
+        <a class="card" href="/greeting-cards.html#card-nav-03">
+          <div class="card-img sq"><img src="/images/cards/new/navidad/Navidad-03-bendiciones-wreath.jpg" width="800" height="800" alt="Bendiciones Navideñas card with envelope"></div>
+          <div class="card-body"><h3>Bendiciones Navideñas</h3><span class="btn btn-navy">See this card</span></div>
+        </a>
+        <a class="card" href="/greeting-cards.html#card-nav-04">
+          <div class="card-img sq"><img src="/images/cards/new/navidad/Navidad-04-prospero-ano-beagle.jpg" width="800" height="800" alt="Feliz Navidad y Próspero Año Nuevo card with envelope"></div>
+          <div class="card-body"><h3>Feliz Navidad y Próspero Año Nuevo</h3><span class="btn btn-navy">See this card</span></div>
+        </a>
+        <a class="card" href="/greeting-cards.html#card-nav-05">
+          <div class="card-img sq"><img src="/images/cards/new/navidad/Navidad-05-que-nieve-snowman.jpg" width="800" height="800" alt="¡Que Nieve! card with envelope"></div>
+          <div class="card-body"><h3>¡Que Nieve!</h3><span class="btn btn-navy">See this card</span></div>
+        </a>
+        <a class="card" href="/greeting-cards.html#card-nav-08">
+          <div class="card-img sq"><img src="/images/cards/new/navidad/Navidad-08-querido-santa-lab.jpg" width="800" height="800" alt="Querido Santa, puedo explicarlo card with envelope"></div>
+          <div class="card-body"><h3>Querido Santa, puedo explicarlo</h3><span class="btn btn-navy">See this card</span></div>
+        </a>
+        <a class="card" href="/greeting-cards.html#card-nav-09">
+          <div class="card-img sq"><img src="/images/cards/new/navidad/Navidad-09-calidos-deseos-cardinal.jpg" width="800" height="800" alt="Cálidos Deseos en estas Fiestas card with envelope"></div>
+          <div class="card-body"><h3>Cálidos Deseos en estas Fiestas</h3><span class="btn btn-navy">See this card</span></div>
+        </a>
+        <a class="card" href="/greeting-cards.html#card-nav-10">
+          <div class="card-img sq"><img src="/images/cards/new/navidad/Navidad-10-con-carino-sled.jpg" width="800" height="800" alt="Con Cariño en Navidad card with envelope"></div>
+          <div class="card-body"><h3>Con Cariño en Navidad</h3><span class="btn btn-navy">See this card</span></div>
+        </a>
+      </div>
+      <div class="section-cta">
+        <a class="btn btn-gold" href="/greeting-cards.html#tarjetas-en-espanol">See all 80 designs</a>
+        <a class="btn btn-ghost" href="https://buy.stripe.com/bJe4gzfwW19N3NZdlG8so1I?client_reference_id=ES-ASSORTED" target="_blank" rel="noopener">Assorted set of 6 &mdash; $39</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="retailers" id="retailers">
+    <div class="wrap">
+      <h2>For Retailers</h2>
+      <p>Wholesale collections, catalogs and a shop on Faire. The New Tradition is written for the customers in hardware stores, garden centers, auto parts counters and along the road, and the classic line is ready for any card rack.</p>
+      <div class="cta-row">
+        <a class="btn btn-gold" href="/the-new-tradition/">The New Tradition for retailers</a>
+        <a class="btn btn-ghost" href="/cards/">Wholesale catalog</a>
+        <a class="btn btn-ghost" href="https://faire.com/direct/melonglowbooks" target="_blank" rel="noopener">Shop on Faire</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p>I will personally handle your account. The fastest way to reach me is <a href="mailto:Brian@AdorableGreetings.com">Brian@AdorableGreetings.com</a>.</p>
+      <p>For general questions: <a href="mailto:Support@AdorableGreetings.com">Support@AdorableGreetings.com</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-brand">Adorable Greetings™</p>
+      <p>The future is ours.</p>
+      <p>A Melon Glow Company LLC brand</p>
+    </div>
+    <div>
+      <p>&copy; 2026 Adorable Greetings™</p>
+      <p>Printed in the USA.</p>
+      <p><a href="mailto:Brian@AdorableGreetings.com">Brian@AdorableGreetings.com</a><br>
+      <a href="mailto:Support@AdorableGreetings.com">Support@AdorableGreetings.com</a></p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

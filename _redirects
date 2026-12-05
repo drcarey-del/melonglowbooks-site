@@ -1,3 +1,7 @@
+# Adorable Greetings domain: serve the brand home at / (inert until the domain is assigned on Netlify)
+https://adorablegreetings.com/     /adorable-greetings-home/index.html  200!
+https://www.adorablegreetings.com/ /adorable-greetings-home/index.html  200!
+
 /AutoParts  /autoparts/  301
 /autoparts  /autoparts/  301
 /snowy-christmas-miracle-preview  /snowy-christmas-miracle-lookinside  301
