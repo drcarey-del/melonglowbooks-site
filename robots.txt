@@ -1,5 +1,6 @@
 User-agent: *
-Disallow: /tesla/
+Disallow: /tesla1941
+Disallow: /tesla1941/
 Disallow: /Ford1941/
 Disallow: /ford1941/
 Disallow: /oreilly/
