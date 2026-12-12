@@ -24,9 +24,14 @@
   Access-Control-Allow-Origin: *
 
 # Private Tesla flipbook: direct link only, kept out of search engines.
-/tesla/*
+# /tesla is intentionally absent so the old URL 404s (no redirect).
+/tesla1941
   X-Robots-Tag: noindex, nofollow
-/tesla/pages/*
+/tesla1941/
+  X-Robots-Tag: noindex, nofollow
+/tesla1941/*
+  X-Robots-Tag: noindex, nofollow
+/tesla1941/pages/*
   Cache-Control: public, max-age=31536000, immutable
 
 # Private Ford flipbook: direct link only, kept out of search engines.
